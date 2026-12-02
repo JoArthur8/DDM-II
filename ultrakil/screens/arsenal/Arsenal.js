@@ -2,9 +2,9 @@ import React from 'react';
 import {View,Text,Pressable,ScrollView,Image} from 'react-native';
 import styles from './Estilo';
 const armas=[
- {n:'01',nome:'REVOLVER',tipo:'PRECISÃO',desc:'Arma versátil para disparos rápidos e certeiros.',img:require('../../assets/images/AltRevCon1.webp')},
- {n:'02',nome:'SHOTGUN',tipo:'CURTA DISTÂNCIA',desc:'Grande impacto em combate próximo.',img:require('../../assets/images/shotgun.jpg')},
- {n:'03',nome:'NAILGUN',tipo:'DISPARO CONTÍNUO',desc:'Lança projéteis em sequência contra os alvos.',img:require('../../assets/images/NailCon1.webp')}
+ {n:'01',nome:'REVOLVER',tipo:'PRECISÃO',desc:'Arma versátil para disparos precisos.',img:require('../../assets/images/AltRevCon1.webp')},
+ {n:'02',nome:'SHOTGUN',tipo:'CURTA DISTÂNCIA',desc:'Dê um soco para causa uma explosão estilosa.',img:require('../../assets/images/shotgun.jpg')},
+ {n:'03',nome:'NAILGUN',tipo:'DISPARO CONTÍNUO',desc:'Lança projéteis em sequência contra os alvos (Bem ruim).',img:require('../../assets/images/NailCon1.webp')}
 ];
 export default function Arsenal({navigation}) {
  return(
