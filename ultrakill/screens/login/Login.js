@@ -9,7 +9,7 @@ export default function Login({navigation}) {
  <ScrollView contentContainerStyle={styles.container}>
   <Image source={require('../../assets/images/fraud.jpg')} style={styles.hero} resizeMode="cover"/>
   
-  <Text style={styles.logoTop}>MANKIND IS</Text><Text style={styles.logo}>ULTRAKILL</Text><Text style={styles.subLogo}>MACHINE • VIOLENCE • HELL</Text>
+  <Text style={styles.logoTop}>MANKIND IS</Text><Text style={styles.logo}>DEAD</Text><Text style={styles.subLogo}>BLOOD IS FUEL </Text>
   
   <Text style={styles.titulo}>ACESSO AO SISTEMA</Text>
   
