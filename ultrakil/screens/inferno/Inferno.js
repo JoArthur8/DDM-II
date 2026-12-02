@@ -2,8 +2,8 @@ import React from 'react';
 import {View,Text,Pressable,ScrollView,Image} from 'react-native';
 import styles from './Estilo';
 const camadas=[
- {n:'0',nome:'PRELUDE',sub:'O INÍCIO DA DESCIDA',desc:'O primeiro contato da máquina com as profundezas.',img:require('../../assets/images/inferno.png')},
- {n:'1',nome:'LIMBO',sub:'A CAMADA EXTERIOR',desc:'Estruturas abandonadas e caminhos cheios de ameaças.',img:require('../../assets/images/limbo.png')}
+ {n:'0',nome:'VIOLENCE',sub:'A NOITE SEM FIM',desc:'A guerra sem fim que consumiu o mundo.',img:require('../../assets/images/violence.jpg')},
+ {n:'1',nome:'FRAUD',sub:'A FALHA DA CRIAÇÃO',desc:'A paz odiada pelo inferno.',img:require('../../assets/images/fraud2.jpg')}
 ];
 export default function Inferno({navigation}) {
  return (

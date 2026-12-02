@@ -12,7 +12,7 @@ export default function Home({navigation,route}) {
                     <Text style={styles.sair}>SAIR ↗</Text>
                 </Pressable>
         </View>
-        <Image source={require('../../assets/images/inferno.png')} style={styles.banner} resizeMode="cover"/>
+        <Image source={require('../../assets/images/v1(2).jpg')} style={styles.banner} resizeMode="cover"/>
 
         <Text style={styles.eyebrow}>BEM-VINDO, {usuario.toUpperCase()}</Text>
         
@@ -29,7 +29,7 @@ export default function Home({navigation,route}) {
         <Text style={styles.secao}>SELECIONE UM DESTINO</Text>
 
         <Pressable style={styles.card} onPress={()=>navigation.navigate('Arsenal')}><Image source={require('../../assets/images/revolver.png')} style={styles.cardImage}/><View style={styles.cardTextos}><Text style={styles.cardTitulo}>ARSENAL</Text><Text style={styles.cardDescricao}>Armas e equipamentos</Text></View><Text style={styles.seta}>↗</Text></Pressable>
-        <Pressable style={styles.card} onPress={()=>navigation.navigate('Inferno')}><Image source={require('../../assets/images/limbo.png')} style={styles.cardImage}/><View style={styles.cardTextos}><Text style={styles.cardTitulo}>INFERNO</Text><Text style={styles.cardDescricao}>Camadas e desafios</Text></View><Text style={styles.seta}>↗</Text></Pressable>
+        <Pressable style={styles.card} onPress={()=>navigation.navigate('Inferno')}><Image source={require('../../assets/images/fraud2.jpg')} style={styles.cardImage}/><View style={styles.cardTextos}><Text style={styles.cardTitulo}>INFERNO</Text><Text style={styles.cardDescricao}>Camadas e desafios</Text></View><Text style={styles.seta}>↗</Text></Pressable>
         <Text style={styles.rodape}>ULTRAKILL FAN APP • PROJETO EDUCACIONAL</Text>
 
  </ScrollView>;
